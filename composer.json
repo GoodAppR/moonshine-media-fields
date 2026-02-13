@@ -1,0 +1,30 @@
+{
+    "name": "goodappr/moonshine-media-fields",
+    "version": "1.1.0",
+    "description": "Audio, AudioList, Video, VideoList fields for MoonShine 4.x - media with preview and modals",
+    "keywords": ["moonshine", "laravel", "audio", "video", "media", "admin"],
+    "type": "library",
+    "license": "MIT",
+    "authors": [{"name": "Yurii Bulavkin", "email": "iubulavkin@yandex.ru"}],
+    "require": {
+        "php": "^8.2",
+        "moonshine/moonshine": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MoonShine\\MediaFields\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MoonShine\\MediaFields\\Providers\\MediaFieldsServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

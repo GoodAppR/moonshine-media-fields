@@ -1,0 +1,259 @@
+.msf-modal-dialog-sm { --ms-modal-dialog-max-width: 24rem; }
+.msf-modal-dialog-md { --ms-modal-dialog-max-width: 32.5rem; }
+.msf-modal-dialog-lg { --ms-modal-dialog-max-width: 50rem; }
+.msf-modal-dialog-xl { --ms-modal-dialog-max-width: 80rem; }
+.msf-modal-dialog-2xl { --ms-modal-dialog-max-width: 96rem; }
+
+.msf-audio-player {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-base-stroke);
+    border-radius: var(--radius-lg, 0.5rem);
+    background-color: var(--color-base-200);
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.msf-audio-player:hover {
+    border-color: var(--color-base-300);
+}
+
+.dark .msf-audio-player,
+[data-theme="dark"] .msf-audio-player {
+    background-color: var(--color-base-300);
+    border-color: var(--color-base-600);
+}
+
+.dark .msf-audio-player:hover,
+[data-theme="dark"] .msf-audio-player:hover {
+    border-color: var(--color-base-500);
+}
+
+.msf-audio-player .msf-audio-play-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: none;
+    background: var(--color-primary);
+    color: var(--color-primary-text);
+    cursor: pointer;
+    transition: transform 0.15s, opacity 0.2s;
+}
+
+.msf-audio-player .msf-audio-play-btn:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.msf-audio-player .msf-audio-play-btn svg {
+    width: 1rem;
+    height: 1rem;
+}
+
+.msf-audio-player .msf-audio-track-wrap {
+    flex: 1;
+    min-width: 0;
+}
+
+.msf-audio-player .msf-audio-track {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    background: var(--color-base);
+    border-radius: 3px;
+    outline: none;
+}
+
+.msf-audio-player .msf-audio-track::-webkit-slider-runnable-track {
+    height: 6px;
+    background: var(--color-base);
+    border-radius: 3px;
+}
+
+.msf-audio-player .msf-audio-track::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    cursor: pointer;
+    margin-top: -4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.dark .msf-audio-player .msf-audio-track::-webkit-slider-thumb,
+[data-theme="dark"] .msf-audio-player .msf-audio-track::-webkit-slider-thumb {
+    background: var(--color-primary);
+}
+
+.msf-audio-player .msf-audio-track::-moz-range-track {
+    height: 6px;
+    background: var(--color-base);
+    border-radius: 3px;
+}
+
+.msf-audio-player .msf-audio-track::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.msf-audio-player .msf-audio-time {
+    font-size: 0.75rem;
+    color: var(--color-base-text);
+    opacity: 0.8;
+    flex-shrink: 0;
+    min-width: 2.5rem;
+    text-align: right;
+}
+
+.msf-audio-player audio {
+    position: absolute;
+    width: 0;
+    height: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.msf-audio-field .dropzone,
+.msf-audio-field .dropzone-items,
+.msf-audio-list-field .dropzone,
+.msf-audio-list-field .dropzone-items {
+    width: 100%;
+}
+
+.msf-audio-item {
+    overflow: visible;
+    width: 100%;
+    min-width: 0;
+}
+
+.dropzone-item-file.msf-audio-item > div,
+.msf-audio-field .msf-audio-item > div,
+.msf-audio-list-field .msf-audio-item > div {
+    width: 100% !important;
+    min-width: 0;
+    flex: 1 1 0;
+}
+
+.msf-audio-item .msf-audio-player {
+    flex: 1 1 0;
+    min-width: 0;
+    width: 100%;
+}
+
+.msf-audio-item .msf-audio-player .msf-audio-track-wrap {
+    flex: 1 1 0;
+    min-width: 0;
+    width: 100%;
+}
+
+.msf-audio-remove-btn {
+    flex-shrink: 0;
+    min-width: 2rem;
+    min-height: 2rem;
+}
+
+.msf-audio-modal-actions {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-base-stroke);
+}
+
+.msf-video-field .dropzone-item.msf-video-item {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.msf-video-list-field .dropzone-item.msf-video-list-item {
+    height: auto;
+    overflow: visible;
+}
+
+.msf-video-list-field .msf-video-list-grid .dropzone-item.msf-video-list-item {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.msf-video-list-field .msf-video-list-grid .msf-video-list-item .msf-video-player-wrap {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.msf-video-list-field .msf-video-list-grid .msf-video-list-item video {
+    max-width: 100%;
+    width: 100%;
+}
+
+.msf-video-list-field .msf-video-list-carousel .dropzone-item.msf-video-list-item {
+    width: 20rem;
+    min-width: 20rem;
+    flex-shrink: 0;
+}
+
+.msf-video-player-wrap {
+    border-radius: var(--radius-lg, 0.5rem);
+    overflow: hidden;
+    background: var(--color-base-200);
+    border: 1px solid var(--color-base-stroke);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.dark .msf-video-player-wrap,
+[data-theme="dark"] .msf-video-player-wrap {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.msf-video-player-wrap video {
+    width: 100%;
+    display: block;
+    border-radius: inherit;
+}
+
+.msf-video-list-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.msf-video-list-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+.msf-video-list-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.msf-video-list-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
+
+.msf-video-list-carousel {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    scroll-snap-type: x mandatory;
+}
+
+.msf-video-list-carousel .msf-video-list-item,
+.msf-video-list-carousel .msf-video-list-preview-item {
+    flex-shrink: 0;
+    width: 280px;
+    scroll-snap-align: start;
+}
+
+.msf-video-list-grid .msf-video-list-preview-item {
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    .msf-video-list-grid.cols-3,
+    .msf-video-list-grid.cols-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
